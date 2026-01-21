@@ -1,0 +1,125 @@
+/* Write CSS here */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0px;
+  font-family: 'Roboto';
+}
+
+.bg {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/stopwatch-sm-bg.png');
+  background-size: cover;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+@media screen and (min-width: 768px) {
+  .bg {
+    background-image: url('https://assets.ccbp.in/frontend/react-js/stopwatch-lg-bg.png');
+    align-items: flex-start;
+    justify-content: flex-start;
+    padding: 120px;
+    background-size: cover;
+    height: 100vh;
+  }
+}
+
+.stopwatch-cont {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 400px;
+}
+
+h1 {
+  color: #333333;
+  font-size: 56px;
+  font-weight: bold;
+  margin-bottom: 27px;
+  text-align: center;
+}
+
+.card {
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0px 4px 16px 0px #bfbfbf;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.mini {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+img {
+  height: 24px;
+  width: 24px;
+  margin-right: 10px;
+}
+
+p{
+  color: #333333;
+  font-size: 18px;
+  font-weight: 500;
+  margin: 0;
+}
+
+.time {
+  color: #333333;
+  font-size: 56px;
+  font-weight: bold;
+  margin-top: 30px;
+  margin-bottom: 30px;
+}
+
+.buttons {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.start-btn {
+  background-color: #1db05f;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.stop-btn {
+  background-color: #ef0d36;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.reset-btn {
+  background-color: #eaa800;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
